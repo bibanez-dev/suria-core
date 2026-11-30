@@ -2,25 +2,24 @@
 layout: default
 title: SurIA
 ---
-[Servicios](servicios) | [Spotlight](spotlight) | [Contacto](contacto)
-
 # SurIA
 
-**SurIA** es una consultora de inteligencia artificial enfocada en implementar IA de forma **estructurada, medible y escalable**.
+**Inteligencia artificial aplicada a problemas reales de negocio.**
 
-## Qué hacemos
+SurIA ayuda a organizaciones a identificar oportunidades, priorizar iniciativas e implementar soluciones de IA con objetivos medibles.
 
-- **SurIA Spotlight**: Optimización de visibilidad en entornos IA (AI Discovery Optimization)
-- **Optimización de Flujos con IA**: automatización y mejora de procesos operativos
-- **Asesoría Estratégica en IA**: definición de roadmap y prioridades ejecutivas
+[Servicios](servicios) · [Spotlight](spotlight) · [Contacto](contacto)
 
-## En qué creemos
+## Nuestro enfoque
 
-- Resultados medibles (KPI primero)
-- Implementación práctica (menos “hype”, más ejecución)
-- Documentación y método
-- Iteración rápida con pilotos
+Ver. Priorizar. Implementar.
 
-## Contacto
+Entender el problema, definir el impacto esperado, validar mediante pilotos e iterar a partir de resultados.
 
-bibanez00@gmail.com
+## SurIA Asistente
+
+Solución de asistencia conversacional orientada a mejorar la atención y organizar el conocimiento del negocio. Consultá las capacidades y disponibilidad actuales en nuestra [web oficial](https://suriaconsultora.com).
+
+## Más información
+
+[Web oficial](https://suriaconsultora.com) · [Contacto institucional](mailto:contacto@suriaconsultora.com)
