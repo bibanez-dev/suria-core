@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/github-banner.png" alt="SurIA — Public technology portfolio" width="100%">
+
 # SurIA
 
 ### Artificial intelligence applied to real business challenges.
@@ -38,9 +40,11 @@ Visit our [official website](https://suriaconsultora.com) for current offerings 
 
 ## Technology perspective
 
-Our public materials focus on capabilities rather than production implementation: conversational interfaces, structured business knowledge, workflow automation, evaluation and human escalation.
+![Conceptual flow of an AI-assisted business workflow, from a request to a response, action, or human handoff, with evaluation feeding back into AI assistance.](assets/conceptual-flow.svg)
 
-These are conceptual building blocks, not a disclosure of our production architecture or a guarantee that every capability is available in every deployment.
+An AI-assisted workflow starts with a business question or task. The assistant uses relevant business knowledge to help respond, trigger an agreed action, or hand off the request to a person. Teams evaluate outcomes and use what they learn to improve the workflow.
+
+The diagram illustrates capabilities at a conceptual level. The steps and level of human oversight depend on the use case.
 
 ## Explore the portfolio
 

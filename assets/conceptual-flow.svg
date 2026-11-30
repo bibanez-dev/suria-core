@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="304" viewBox="0 0 960 304" role="img" aria-labelledby="title desc">
+  <title id="title">Example of an AI-assisted business workflow</title>
+  <desc id="desc">A request or task is interpreted using relevant business knowledge. The next step may be a response, an action, or a handoff to a person. Teams evaluate outcomes to improve the workflow.</desc>
+  <rect width="960" height="304" rx="20" fill="#FAF7F1"/>
+  <g font-family="Inter, system-ui, sans-serif" fill="#1F3D2E">
+    <text x="40" y="58" font-family="Playfair Display, Georgia, serif" font-size="31">AI-assisted business workflow</text>
+    <g fill="none" stroke="#B8734B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M304 156h36m-7-7 7 7-7 7M619 156h36m-7-7 7 7-7 7"/>
+      <path d="M792 211v40q0 12-12 12h-12M510 263h-18q-12 0-12-12v-33m-7 7 7-7 7 7"/>
+    </g>
+    <g stroke="#1F3D2E" stroke-opacity=".3" fill="none">
+      <rect x="40" y="101" width="250" height="110" rx="12"/>
+      <rect x="355" y="101" width="250" height="110" rx="12"/>
+    </g>
+    <rect x="670" y="101" width="250" height="110" rx="12" fill="#1F3D2E"/>
+    <g font-size="21" font-weight="600">
+      <text x="58" y="140">Business request</text>
+      <text x="373" y="140">AI assistance</text>
+      <text x="688" y="140" fill="#FAF7F1">Next step</text>
+    </g>
+    <g font-size="17" fill="#2B2B2B">
+      <text x="58" y="170">A question or a task</text>
+      <text x="373" y="170">Interpret with relevant</text>
+      <text x="373" y="193">business knowledge</text>
+      <text x="688" y="170" fill="#FAF7F1">Respond, act, or hand off</text>
+      <text x="688" y="193" fill="#FAF7F1">to a person</text>
+    </g>
+    <text x="639" y="269" text-anchor="middle" font-size="16" font-weight="600">Evaluate outcomes and improve</text>
+  </g>
+</svg>
