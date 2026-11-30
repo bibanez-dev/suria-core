@@ -2,12 +2,11 @@
 layout: default
 title: Contacto
 ---
-
 # Contacto
 
-Si querés explorar un piloto o una auditoría inicial:
+Conocé SurIA y sus soluciones en [suriaconsultora.com](https://suriaconsultora.com).
 
-- Email: bibanez00@gmail.com
-- Telefono: 2215719109
+- [Correo institucional](mailto:contacto@suriaconsultora.com)
+- [WhatsApp institucional](https://wa.me/18392452644)
 
-> Nota: SurIA trabaja con un enfoque de “piloto medible” antes de escalar.
+No compartas credenciales ni datos confidenciales a través de repositorios o canales públicos.
