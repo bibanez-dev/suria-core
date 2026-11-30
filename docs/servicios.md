@@ -2,39 +2,22 @@
 layout: default
 title: Servicios
 ---
+# Soluciones SurIA
 
-# Servicios
+## SurIA Asistente
 
-## 1) SurIA Spotlight (AI Discovery Optimization)
+Asistencia conversacional orientada a la atención y al conocimiento del negocio, con derivación humana según el alcance definido.
 
-**Objetivo:** mejorar cómo una empresa es encontrada, interpretada y recomendada por asistentes de IA.
+## Optimización de flujos con IA
 
-**Entregables típicos:**
-- Diagnóstico de visibilidad en IA
-- Estructuración de conocimiento (qué debe “entender” la IA de tu negocio)
-- Plan de contenidos y señales (web, fichas, FAQs, fuentes)
-- Roadmap de implementación y métricas
+Identificación de fricciones operativas, diseño de mejoras y validación mediante pilotos medibles.
 
----
+## Asesoría estratégica en IA
 
-## 2) Optimización de Flujos con IA
+Evaluación de oportunidades, priorización y planificación de la adopción de inteligencia artificial.
 
-**Objetivo:** aplicar IA para reducir fricción operativa, mejorar tiempos y claridad del servicio.
+## SurIA Spotlight
 
-**Entregables típicos:**
-- Mapeo del proceso actual
-- Identificación de quick wins
-- Diseño de flujo futuro (con IA)
-- Piloto + métricas de impacto
+Evaluación de la visibilidad y consistencia de la información pública de una organización en entornos de IA. No implica garantías de posicionamiento o recomendación.
 
----
-
-## 3) Asesoría Estratégica en IA
-
-**Objetivo:** ayudar a líderes a decidir por dónde empezar y cómo escalar.
-
-**Entregables típicos:**
-- Evaluación de madurez
-- Mapa de oportunidades
-- Roadmap 30-60-90 días
-- Gobernanza y criterios de éxito
+Consultá la oferta y disponibilidad actual en [suriaconsultora.com](https://suriaconsultora.com).
